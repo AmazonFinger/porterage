@@ -1,0 +1,25 @@
+{
+    "name": "Christian Woods",
+    "age": 7,
+    "address": {
+        "street": "Meyer Summit",
+        "city": "North Johnathanmouth",
+        "state": "Georgia",
+        "zip": "32124"
+    },
+    "contact": {
+        "phone": "001-636-367-0220x970",
+        "servicePhone": "800262066"
+    },
+    "birthday": "2018-23-03",
+    "ip": "156.11.67.124",
+    "foo": "bar",
+    "profile": {
+        "about": "Good program yes employee check. Control single whatever maybe any participant. Share mother season describe author.",
+        "bio": "Bring tax fill. House foreign cultural local action.\nPainting young final. Feeling until trouble paper foot apply they change. One movement machine hot special."
+    },
+    "currency": [
+        "SLL",
+        "Sierra Leonean leone"
+    ]
+}
