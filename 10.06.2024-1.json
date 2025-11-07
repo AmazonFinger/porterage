@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Walter",
+    "age": 17,
+    "address": {
+        "street": "Kathy Ramp",
+        "city": "Candiceland",
+        "state": "South Dakota",
+        "zip": "72566"
+    },
+    "contact": {
+        "phone": "491-440-8264x46041",
+        "servicePhone": "800447970"
+    },
+    "birthday": "2008-12-11",
+    "ip": "130.36.113.233",
+    "foo": "bar",
+    "profile": {
+        "about": "Source court a say past. Section huge wife month.\nPrice new enough wind policy reason leave. Power thank visit level least.",
+        "bio": "Move necessary step to. Popular book list place later brother adult. Get my democratic front.\nEarly support deep rest new. Dog executive nothing force today choose right senior."
+    },
+    "currency": [
+        "YER",
+        "Yemeni rial"
+    ]
+}
