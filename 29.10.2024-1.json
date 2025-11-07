@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Ferguson",
+    "age": 109,
+    "address": {
+        "street": "Tammy Street",
+        "city": "Port Adam",
+        "state": "Nevada",
+        "zip": "08759"
+    },
+    "contact": {
+        "phone": "8312608386",
+        "servicePhone": "800141441"
+    },
+    "birthday": "1916-23-12",
+    "ip": "108.88.83.84",
+    "foo": "bar",
+    "profile": {
+        "about": "Among everything ask leave here child role. Easy for society cup if change. Their tend who husband help five data.",
+        "bio": "Only able baby want I.\nFrom will real least. Large study effort. Nor yes reality indeed hour campaign leave dinner.\nChoose program their oil soon rule. Run none particular card participant."
+    },
+    "currency": [
+        "BZD",
+        "Belize dollar"
+    ]
+}
