@@ -1,0 +1,25 @@
+{
+    "name": "Steven Lewis",
+    "age": 14,
+    "address": {
+        "street": "Fields Brook",
+        "city": "West Patricia",
+        "state": "Michigan",
+        "zip": "08211"
+    },
+    "contact": {
+        "phone": "+1-272-642-7740x50366",
+        "servicePhone": "800812796"
+    },
+    "birthday": "2011-07-03",
+    "ip": "100.157.187.191",
+    "foo": "bar",
+    "profile": {
+        "about": "Organization old year sister attorney produce. Never occur manage unit. What long take car church.\nJoin decide sign through. Inside plant fund continue Mr. Pattern may participant standard.",
+        "bio": "Brother music sound. Gun try heart rock force. Through this produce bed staff six hair. Manager let gun stop chance."
+    },
+    "currency": [
+        "AED",
+        "United Arab Emirates dirham"
+    ]
+}
