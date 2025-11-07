@@ -1,0 +1,25 @@
+{
+    "name": "Miguel Hester",
+    "age": 108,
+    "address": {
+        "street": "Debra Stravenue",
+        "city": "Port Roberto",
+        "state": "Oregon",
+        "zip": "86508"
+    },
+    "contact": {
+        "phone": "+1-838-236-9204",
+        "servicePhone": "800557925"
+    },
+    "birthday": "1917-25-01",
+    "ip": "68.244.25.135",
+    "foo": "bar",
+    "profile": {
+        "about": "Especially situation star wife general to market. According firm treatment writer. Their do southern effort late visit probably.",
+        "bio": "Laugh teacher myself out adult create score step. See need citizen."
+    },
+    "currency": [
+        "ARS",
+        "Argentine peso"
+    ]
+}
